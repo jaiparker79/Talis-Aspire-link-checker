@@ -106,8 +106,6 @@ function Test-Url {
             # ----- STEP 2: 404, 405, 500 -----
             if ($response.StatusCode -eq 404) {
                 return $response.StatusCode
-            } elseif ($response.StatusCode -eq 405) {
-                return $response.StatusCode
             } elseif ($response.StatusCode -eq 500) {
                 return "Server Error $($response.StatusCode)"
             }
