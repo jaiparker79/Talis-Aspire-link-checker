@@ -199,7 +199,7 @@ if ($csvFiles.Length -eq 0) {
 
 Write-Host ""
 Write-Host "##########################################################################" -ForegroundColor DarkYellow
-Write-Host "Talis Aspire link checking script with cancellation checking (Version 1.5)" -ForegroundColor DarkYellow
+Write-Host "Talis Aspire link checking script with cancellation checking (Version 1.6)" -ForegroundColor DarkYellow
 Write-Host "##########################################################################" -ForegroundColor DarkYellow
 Write-Host ""
 
